@@ -1,0 +1,32 @@
+{
+  "rootNodes": ["artboard"],
+  "nodes": {
+    "artboard": {
+      "id": "artboard",
+      "type": "artboard",
+      "width": 1080,
+      "height": 1080,
+      "children": ["headline"]
+    },
+    "headline": {
+      "id": "headline",
+      "type": "text",
+      "name": "Headline",
+      "x": 200,
+      "y": 100,
+      "width": 600,
+      "height": 100,
+      "nx": 0.2,
+      "ny": 0.1,
+      "nw": 0.6,
+      "nh": 0.1,
+      "data": {
+        "content": "Luxury Comfort"
+      },
+      "style": {
+        "fontSize": 40,
+        "color": "#111"
+      }
+    }
+  }
+}
